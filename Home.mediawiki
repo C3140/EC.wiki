@@ -10,13 +10,17 @@ Welcome to the EC wiki!
 **パスワード:linkage@12345
 **メールアドレス:
 
+==ノウハウ==
+===[https://docs.aws.amazon.com/ja_jp/apigateway/latest/developerguide/api-gateway-create-api-step-by-step.html API Gateway API を手順を追って作成する]===
 
-===TroubleShooting===
-====The response had HTTP status code 403====
+
+==TroubleShooting==
+===The response had HTTP status code 403===
 *下記エラーが発生すること
 <code>
 Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested resource. Origin 'http://localhost' is therefore not allowed access. The response had HTTP status code 403.
 </code>
 *対策は下記
 **APIのSDKをdownloadする　
-**#apigatewayにログイン
+**#[https://ap-southeast-1.console.aws.amazon.com/apigateway/ apigatewayにログイン]
+**#
