@@ -13,7 +13,8 @@ Welcome to the EC wiki!
 ==ノウハウ==
 ===API Gateway API を手順を追って作成する===
 [https://docs.aws.amazon.com/ja_jp/apigateway/latest/developerguide/api-gateway-create-api-step-by-step.html 手順]
-
+===API Gateway リソースの CORS を有効にする===
+[http://docs.aws.amazon.com/ja_jp/apigateway/latest/developerguide/how-to-cors.html 手順]
 
 ==TroubleShooting==
 ===The response had HTTP status code 403===
