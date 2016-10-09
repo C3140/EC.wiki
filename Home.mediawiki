@@ -44,3 +44,7 @@ Response to preflight request doesn't pass access control check: No 'Access-Cont
 **クライアント側の呼び出すメソッドを実装
 **:生成されたSDKには、「README.md」というファイルを参照してサンプルを作成できるはず([http://docs.aws.amazon.com/ja_jp/apigateway/latest/developerguide/how-to-generate-sdk.html#how-to-generate-sdk-javascript もっと詳しい情報はここ])
 
+==下記は要確認==
+#アカウントあたりの API 数は60なので、API数は多いほど、カウントの追加が必要となります。また、アカウントごとに利用するaccesskeyなどは違うので、それを管理するモジュールの作成は必要となり新規開発は必要 (例えば、共通なメソッドを作成して、そちらで動的に適切なaccesskeyを取得してAPIを呼び出す)
+#API開発は画面開発と並行でやるので、ダミーAPIの作成、あとダミーAPIと本物APIを動的に切り替える機能は必要となり、新規開発は必要
+
