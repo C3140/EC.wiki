@@ -1,0 +1,5 @@
+Welcome to the EC wiki!
+
+
+==環境==
+===AWSアカウント===
