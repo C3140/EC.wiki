@@ -42,5 +42,5 @@ Response to preflight request doesn't pass access control check: No 'Access-Cont
 **#具体的な手順は[http://docs.aws.amazon.com/ja_jp/apigateway/latest/developerguide/how-to-cors.html ここ]を参考ください
 **#修正してから、APIを再度deployが必要です。忘れないてください！！！
 **クライアント側の呼び出すメソッドを実装
-**:生成されたSDKには、「README.md」というファイルを参照してサンプルを作成できるはず
+**:生成されたSDKには、「README.md」というファイルを参照してサンプルを作成できるはず([http://docs.aws.amazon.com/ja_jp/apigateway/latest/developerguide/how-to-generate-sdk.html#how-to-generate-sdk-javascript もっと詳しい情報はここ])
 
