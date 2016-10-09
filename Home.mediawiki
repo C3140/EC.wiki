@@ -15,6 +15,16 @@ Welcome to the EC wiki!
 [https://docs.aws.amazon.com/ja_jp/apigateway/latest/developerguide/api-gateway-create-api-step-by-step.html 手順]
 ===API Gateway リソースの CORS を有効にする===
 [http://docs.aws.amazon.com/ja_jp/apigateway/latest/developerguide/how-to-cors.html 手順]
+===Amazon API Gateway をクロスオリジンで呼び出す (CORS)===
+[http://dev.classmethod.jp/cloud/aws/amazon-api-gateway-cors/ 手順]
+===【新機能】Amazon API Gatewayを使ってAWS LambdaをSDKなしでHTTPS越しに操作する===
+[http://dev.classmethod.jp/cloud/aws/lambda-restful-api-by-using-api-gateway/ 手順]
+===Amazon API Gateway – API作成から動作確認までやってみる===
+[http://dev.classmethod.jp/cloud/aws/api-gateway/ 手順]
+===Amazon API Gateway を独自ドメインで利用する===
+[http://dev.classmethod.jp/cloud/aws/api-gateway-with-custom-domain/ 手順]
+
+
 
 ==TroubleShooting==
 ===The response had HTTP status code 403===
@@ -23,7 +33,7 @@ Welcome to the EC wiki!
 Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested resource. Origin 'http://localhost' is therefore not allowed access. The response had HTTP status code 403.
 </code>
 *対策は下記
-**APIのSDKをdownloadする　
+**APIのSDKをdownloadする[http://docs.aws.amazon.com/ja_jp/apigateway/latest/developerguide/how-to-generate-sdk.html もっと詳しい情報はここ]　
 **#[https://ap-southeast-1.console.aws.amazon.com/apigateway/ apigatewayにログイン]
 **#API  -->  XXXX(自分がdeployしたAPI)  -->　ステージ（Stage） --> 具体のステージ（deployしたAPI）--> SDKの生成のタブ
 **#プラットフォームで「javascript」を選んで、「SDKの生成」を押す
