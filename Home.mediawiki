@@ -7,7 +7,7 @@ Welcome to the EC wiki!
 *ログイン情報
 **アカウント:388742654577
 **ユーザー名:lkg-api
-**パスワード:linkage@12345
+**パスワード:（LKGでよく利用されたパスワードです！！！）
 **メールアドレス:
 
 ==ノウハウ==
@@ -25,4 +25,12 @@ Response to preflight request doesn't pass access control check: No 'Access-Cont
 *対策は下記
 **APIのSDKをdownloadする　
 **#[https://ap-southeast-1.console.aws.amazon.com/apigateway/ apigatewayにログイン]
-**#
+**#API  -->  XXXX(自分がdeployしたAPI)  -->　ステージ（Stage） --> 具体のステージ（deployしたAPI）--> SDKの生成のタブ
+**#プラットフォームで「javascript」を選んで、「SDKの生成」を押す
+**#これで、該当APIのクライアント側用のSDKが生成される
+**一旦CORSを有効にする。
+**#具体的な手順は[http://docs.aws.amazon.com/ja_jp/apigateway/latest/developerguide/how-to-cors.html ここ]を参考ください
+**#修正してから、APIを再度deployが必要です。忘れないてください！！！
+**クライアント側の呼び出すメソッドを実装
+**:生成されたSDKには、「README.md」というファイルを参照してサンプルを作成できるはず
+
