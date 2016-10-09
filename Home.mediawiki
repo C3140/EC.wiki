@@ -3,6 +3,12 @@ Welcome to the EC wiki!
 
 ==環境==
 ===AWSアカウント===
+*ログインURL :  https://ap-southeast-1.console.aws.amazon.com/console/home?region=ap-southeast-1
+*ログイン情報
+**アカウント:388742654577
+**ユーザー名:lkg-api
+**パスワード:linkage@12345
+**メールアドレス:
 
 
 ===TroubleShooting===
