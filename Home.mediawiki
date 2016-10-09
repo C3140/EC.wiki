@@ -17,3 +17,4 @@ Welcome to the EC wiki!
 <code>
 Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested resource. Origin 'http://localhost' is therefore not allowed access. The response had HTTP status code 403.
 </code>
+*対策は下記
