@@ -11,7 +11,8 @@ Welcome to the EC wiki!
 **メールアドレス:
 
 ==ノウハウ==
-===[https://docs.aws.amazon.com/ja_jp/apigateway/latest/developerguide/api-gateway-create-api-step-by-step.html API Gateway API を手順を追って作成する]===
+===API Gateway API を手順を追って作成する===
+[https://docs.aws.amazon.com/ja_jp/apigateway/latest/developerguide/api-gateway-create-api-step-by-step.html 手順]
 
 
 ==TroubleShooting==
